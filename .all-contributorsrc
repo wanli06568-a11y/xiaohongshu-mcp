@@ -378,6 +378,33 @@
       "contributions": [
         "code"
       ]
+    },
+    {
+      "login": "kalivid",
+      "name": "kalivid",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22721966?v=4",
+      "profile": "https://github.com/kalivid",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "zhyfor",
+      "name": "zhyfor",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6119494?v=4",
+      "profile": "https://github.com/zhyfor",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "SkySlity",
+      "name": "SkySlity",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52128805?v=4",
+      "profile": "https://github.com/SkySlity",
+      "contributions": [
+        "code"
+      ]
     }
   ],
   "contributorsPerLine": 7,
